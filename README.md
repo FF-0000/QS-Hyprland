@@ -1,0 +1,2 @@
+# QS-Hyprland
+QUICKSHELL Dotfiles
